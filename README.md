@@ -1,4 +1,4 @@
-# 🏏 MS Dhoni ODI Score Prediction
+#  MS Dhoni ODI Score Prediction
 
 A classification project in **Altair AI Studio** that predicts whether MS Dhoni will score **30 or more runs** in an ODI innings, using only information known before he bats.
 
